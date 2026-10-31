@@ -1,6 +1,6 @@
 # Hi, I'm Ayman! 👋
 
-I'm a **Backend Developer**, focused on building practical applications and complete systems with Django and Flutter.
+I'm a **Software Engineer**, focused on building practical applications and complete systems with Django and Flutter.
 
 I enjoy turning real-world requirements into maintainable backend systems, RESTful APIs, and database-driven applications. I also develop cross-platform mobile applications with Flutter.
 
@@ -14,7 +14,7 @@ I enjoy turning real-world requirements into maintainable backend systems, RESTf
       <ul>
         <li><b>Languages: </b>Python, JavaScript, Dart. </li>
         <li><b>Frameworks: </b>Django, Flutter.</li>
-        <li><b>Database: </b>PostgreSQL, MariaDB, MySQL</li>
+        <li><b>Database: </b>PostgreSQL, MariaDB, SQLite</li>
         <li><b>Web: </b> HTML, CSS, TailwindCSS</li>
         <li><b>Tools & Platforms: </b>Git, GitHub, Figma, Firebase, Linux</li>
       </ul>
