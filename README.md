@@ -23,6 +23,7 @@ My experience spans requirements analysis, system design, backend development, R
     </td>
   </tr>
 </table>
+
 ## 🌱 Currently Exploring
 
 - FastAPI
